@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solubility-ph-predictor"
+version = "1.0.0"
+description = "Predict how pH changes the solubility of weak acids and weak bases."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "S M Nazmuz Sakib", email = "sakibpedia@gmail.com"}]
+license = {text = "MIT"}
+dependencies = ['matplotlib', 'numpy']
+
+[project.scripts]
+solubility-ph-predictor = "solubilityph.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["solubilityph*"]

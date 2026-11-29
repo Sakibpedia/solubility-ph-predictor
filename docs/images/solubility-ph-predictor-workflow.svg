@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="454" viewBox="0 0 900 454">
+<rect width="900" height="454" fill="#ffffff"/>
+<rect width="900" height="12" fill="#1f6f78"/>
+<text x="60" y="80" font-size="34" font-weight="bold" fill="#152b3d">pH-Solubility Predictor for Ionisable Drugs</text>
+<text x="60" y="135" font-size="22" font-family="monospace" fill="#1f6f78">Acid: S = S0(1+10^(pH-pKa)); Base: S = S0(1+10^(pKa-pH))</text>
+<line x1="60" y1="165" x2="840" y2="165" stroke="#d7e0e8" stroke-width="2"/>
+<text x="60" y="230" font-size="19" fill="#243447">1. Choose acid or base</text><text x="60" y="276" font-size="19" fill="#243447">2. Set pKa and intrinsic solubility</text><text x="60" y="322" font-size="19" fill="#243447">3. Compute a pH-solubility table</text><text x="60" y="368" font-size="19" fill="#243447">4. Identify the low-solubility region</text>
+<text x="60" y="434" font-size="15" fill="#6b7c8c">S M Nazmuz Sakib · sakibpedia@gmail.com · research/teaching use only</text>
+</svg>
